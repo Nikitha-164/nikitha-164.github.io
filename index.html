@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="DevOps-focused professional portfolio">
+  <title>Ramtheerth Nikitha | DevOps Portfolio</title>
+  <style>
+    :root{--bg:#0b1220;--panel:#121d30;--text:#edf3ff;--muted:#a8b5ca;--accent:#69d5c4;--line:#263650}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 Arial, sans-serif}
+    a{color:var(--accent);text-decoration:none} a:hover{text-decoration:underline}
+    .wrap{width:min(1050px,92%);margin:auto}
+    header{position:sticky;top:0;background:#0b1220ed;border-bottom:1px solid var(--line);z-index:5}
+    nav{display:flex;justify-content:space-between;align-items:center;padding:16px 0;gap:20px}
+    nav strong{letter-spacing:.5px} nav div{display:flex;gap:18px;flex-wrap:wrap;font-size:14px}
+    .hero{padding:90px 0 70px}
+    .tag{display:inline-block;border:1px solid #32665f;color:var(--accent);padding:5px 12px;border-radius:30px;font-size:13px}
+    h1{font-size:clamp(38px,7vw,66px);line-height:1.08;margin:22px 0 14px}
+    h2{font-size:29px;margin:0 0 22px}
+    .lead{color:var(--muted);font-size:19px;max-width:720px}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+    .btn{display:inline-block;padding:11px 18px;border-radius:8px;border:1px solid var(--accent);font-weight:bold}
+    .primary{background:var(--accent);color:#07131b}
+    section{padding:58px 0;border-top:1px solid var(--line)}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px}
+    .card{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:20px}
+    .card h3{margin:0 0 8px}.card p,.muted{color:var(--muted);margin:0}
+    .chips{display:flex;gap:9px;flex-wrap:wrap}
+    .chip{background:#17263c;border:1px solid var(--line);padding:7px 11px;border-radius:7px;color:#dce8fa;font-size:14px}
+    ul{padding-left:20px;color:var(--muted)}
+    footer{padding:30px 0;color:var(--muted);font-size:14px}
+    @media(max-width:600px){nav{align-items:flex-start;flex-direction:column}.hero{padding:65px 0 50px}nav div{gap:12px}}
+  </style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+  <strong>RAMTHEERTH NIKITHA</strong>
+  <div><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div>
+</nav></div></header>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="tag">DEVOPS • CLOUD • TECHNOLOGY</span>
+    <h1>Hi, I'm <span style="color:var(--accent)">Ramtheerth Nikitha.</span></h1>
+    <p class="lead">DevOps-focused IT professional interested in cloud technologies, automation, containerization and reliable application delivery.</p>
+    <div class="actions">
+      <a class="btn primary" href="#projects">Explore my work</a>
+      <a class="btn" href="mailto:your.email@example.com">Contact me</a>
+    </div>
+  </div>
+
+  <section id="about">
+    <h2>About me</h2>
+    <p class="lead">I am an IT professional at Capgemini with an interest in DevOps and cloud technologies. I am building my skills in tools and platforms used to automate workflows, deploy applications and support modern data and cloud environments. I enjoy learning through practical work and continuously improving my technical skills.</p>
+    <p class="muted" style="margin-top:14px">Edit this introduction to reflect your exact role, experience and career goals.</p>
+  </section>
+
+  <section id="skills">
+    <h2>Technical skills</h2>
+    <div class="chips">
+      <span class="chip">DevOps</span><span class="chip">Kubernetes</span><span class="chip">Docker</span>
+      <span class="chip">Linux</span><span class="chip">Git & GitHub</span><span class="chip">CI/CD</span>
+      <span class="chip">Python</span><span class="chip">SQL</span><span class="chip">Databricks</span>
+      <span class="chip">Cloud fundamentals</span><span class="chip">VS Code</span>
+    </div>
+    <p class="muted" style="margin-top:16px">Keep only the technologies you can confidently discuss in an interview. Add tools such as Terraform or Jenkins only if you have hands-on experience.</p>
+  </section>
+
+  <section id="projects">
+    <h2>DevOps projects</h2>
+    <p class="muted" style="margin-bottom:18px">Hands-on project plans to build and document. Update each card with your implementation screenshots, outcomes and repository link after completing the work.</p>
+    <div class="grid">
+      <article class="card">
+        <span class="tag">Practice project</span>
+        <h3 style="margin-top:12px">1. Containerized Application Deployment</h3>
+        <p>Containerize a sample web application with Docker and deploy it to a Kubernetes cluster. Practice writing Dockerfiles, creating Kubernetes Deployments and Services, and checking application health.</p>
+        <p style="margin-top:12px"><strong>Tech stack:</strong> Docker, Kubernetes, Linux, Git, GitHub</p>
+        <p style="margin-top:10px"><strong>Planned deliverables:</strong> Dockerfile, Kubernetes YAML manifests, setup instructions and deployment screenshots.</p>
+      </article>
+      <article class="card">
+        <span class="tag">Practice project</span>
+        <h3 style="margin-top:12px">2. CI/CD Automation Pipeline</h3>
+        <p>Create a pipeline that retrieves application code from GitHub, builds and tests it, creates a Docker image, and prepares it for deployment. Document each pipeline stage and how failures are handled.</p>
+        <p style="margin-top:12px"><strong>Tech stack:</strong> Jenkins, Git, GitHub, Docker</p>
+        <p style="margin-top:10px"><strong>Planned deliverables:</strong> Jenkinsfile, sample application, pipeline screenshots and setup instructions.</p>
+      </article>
+      <article class="card">
+        <span class="tag">Practice project</span>
+        <h3 style="margin-top:12px">3. Cloud Infrastructure Automation</h3>
+        <p>Use Infrastructure as Code to define and provision a small cloud environment. Practice reusable Terraform configuration, variables, outputs and safe infrastructure lifecycle management.</p>
+        <p style="margin-top:12px"><strong>Tech stack:</strong> Terraform, AWS, Git, Linux</p>
+        <p style="margin-top:10px"><strong>Planned deliverables:</strong> Terraform configuration, README, architecture diagram and deployment notes.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="experience">
+    <h2>Experience & education</h2>
+    <div class="card">
+      <h3>Capgemini — IT Professional</h3>
+      <p class="muted">Add your official job title • Add employment dates</p>
+      <ul>
+        <li>Add your actual responsibilities and technologies used.</li>
+        <li>Highlight relevant DevOps, cloud, Kubernetes or Databricks exposure only where applicable.</li>
+        <li>Include measurable outcomes when you have verified results.</li>
+      </ul>
+    </div>
+    <div class="card" style="margin-top:15px">
+      <h3>Bachelor of Technology (B.Tech)</h3>
+      <p class="muted">Add your college, specialization and graduation year.</p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Let's connect</h2>
+    <p class="lead">I'm open to connecting about DevOps, cloud and technology opportunities.</p>
+    <div class="actions">
+      <a class="btn primary" href="mailto:your.email@example.com">Email me</a>
+      <a class="btn" href="https://www.linkedin.com/in/ramtheerth-nikitha-382352281" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn" href="https://github.com/Nikitha-164" target="_blank" rel="noopener">GitHub</a>
+    </div>
+    <p class="muted" style="margin-top:18px">Replace the sample email and profile links with your real details before publishing.</p>
+  </section>
+</main>
+<footer><div class="wrap">© <span id="year"></span> Ramtheerth Nikitha · Built with HTML and CSS</div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
